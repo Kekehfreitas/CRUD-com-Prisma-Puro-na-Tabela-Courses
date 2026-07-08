@@ -1,0 +1,6 @@
+-- CreateTable
+CREATE TABLE "Courses" (
+    "id" INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+    "nome" TEXT NOT NULL,
+    "carga" INTEGER NOT NULL
+);
